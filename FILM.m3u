@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTVLCOPT:network-caching=1000
+
+# --- CATEGORIA: FILM ---
+
+#EXTINF:-1 tvg-name="La Sposa!" tvg-logo="https://cb01uno.today/wp-content/uploads/2026/04/72VBsOrSqAL._SL1500_-13.jpg" group-title="FILM",La Sposa!(HD)(2026)
+https://n1sxu2vld.mxcontent.net/v2/679n7xnmu6l6wk.mp4?s=MBw6MC_Jg5LWZMZChiIIlQ&e=1775693808&_t=1775679007
+
+#EXTINF:-1 tvg-name="Mangia, Prega e Abbaia" tvg-logo="https://cb01uno.today/wp-content/uploads/2026/03/AAAABbkdWuhHB8LdOp7wzMIVyaUs348Q1S__f3RYsi2XaJjlBqlFG221FwIY8B6VNKrsiYGuRoNh5A88TyCyZxjo69T4huBAMrmmrt7e.jpg" group-title="FILM",Mangia, Prega e Abbaia, il film (HD)(2026)
+https://o230m5y6z.mxcontent.net/v2/xwqxwm37tk4lx.mp4?s=u52g2mYtp0lMKbhlPg5YsA&e=1775694180&_t=1775675833
+
+#EXTINF:-1 tvg-name="Ti Uccideranno" tvg-logo="https://cb01uno.today/wp-content/uploads/2026/04/72VBsOrSqAL._SL1500_-8.jpg" group-title="FILM",Ti Uccideranno, il film (HD)(2026)
+https://n1sxu2vld.mxcontent.net/v2/wlmqvmwzhnrelp.mp4?s=MZox1peAR0aEssyuiUO_Tw&e=1775697684&_t=1775683401
